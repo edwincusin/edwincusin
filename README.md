@@ -36,7 +36,7 @@ Me gusta crear soluciones digitales mediante el desarrollo de aplicaciones web y
 </p>
 
 
-### 📌 Proyectos
+### 📌 Proyectos y prototipos
 - CasoOk
 - AutCheckPass
 
