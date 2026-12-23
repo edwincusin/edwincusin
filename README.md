@@ -17,7 +17,7 @@ Me gusta crear soluciones digitales mediante el desarrollo de aplicaciones web y
 ### 🎨 Frontend y desarrollo móvil
 <p align="left">
   <img src="https://skillicons.dev/icons?i=react" />
-  React · React Native
+  <p aling="center">React · React Native</p>
 </p>
 
 ### ⚙️ Backend
