@@ -6,27 +6,33 @@ Me gusta crear soluciones digitales mediante el desarrollo de aplicaciones web y
 
 
 
+
 ## 🚀 Tecnologías y herramientas
 
 ### 💻 Lenguajes
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=js,ts,java,html,css](https://skillicons.dev/icons?i=js,ts,java,html,css)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,ts,java,html,css" />
+</p>
 
 ### 🎨 Frontend y desarrollo móvil
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=react,reactnative,bootstrap](https://skillicons.dev/icons?i=react,reactnative,bootstrap)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,bootstrap" />
+</p>
 
 ### ⚙️ Backend
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=nodejs,spring,hibernate,prisma](https://skillicons.dev/icons?i=nodejs,spring,hibernate,prisma)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,spring,prisma" />
+</p>
 
 ### 🗄️ Bases de datos
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=postgres,mysql,sqlite,firebase](https://skillicons.dev/icons?i=postgres,mysql,sqlite,firebase)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,firebase" />
+</p>
 
 ### 🛠️ Herramientas
-
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=git,github,docker,postman,vscode](https://skillicons.dev/icons?i=git,github,docker,postman,vscode)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode" />
+</p>
 
 
 ### 📌 Proyectos
