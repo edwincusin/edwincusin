@@ -1,16 +1,40 @@
-## Hi there 👋
+# 👋 ¡Hola! Soy Edwin Cusin
 
-<!--
-**edwincusin/edwincusin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Desarrollador de Software Junior | Quito, Ecuador
 
-Here are some ideas to get you started:
+Me gusta crear soluciones digitales mediante el desarrollo de aplicaciones web y móviles. Estoy en constante aprendizaje, fortaleciendo mis habilidades en frontend, backend y bases de datos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+## 🚀 Tecnologías y herramientas
+
+### 💻 Lenguajes
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=js,ts,java,html,css](https://skillicons.dev/icons?i=js,ts,java,html,css)" /> \</p>
+
+### 🎨 Frontend y desarrollo móvil
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=react,reactnative,bootstrap](https://skillicons.dev/icons?i=react,reactnative,bootstrap)" /> \</p>
+
+### ⚙️ Backend
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=nodejs,spring,hibernate,prisma](https://skillicons.dev/icons?i=nodejs,spring,hibernate,prisma)" /> \</p>
+
+### 🗄️ Bases de datos
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=postgres,mysql,sqlite,firebase](https://skillicons.dev/icons?i=postgres,mysql,sqlite,firebase)" /> \</p>
+
+### 🛠️ Herramientas
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=git,github,docker,postman,vscode](https://skillicons.dev/icons?i=git,github,docker,postman,vscode)" /> \</p>
+
+
+### 📌 Proyectos
+- CasoOk
+- AutCheckPass
+
+### 📚 Formación
+- Tecnología Desarrollo de Software
+- Tecnología en Análisis de Sistemas
+
+⭐ *Aprendiendo, desarrollando y construyendo nuevas soluciones cada día.*
