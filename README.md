@@ -1,6 +1,6 @@
 # 👋 ¡Hola! Soy Edwin Cusin
 
-### 💻 Desarrollador de Software Junior | Quito, Ecuador
+### 💻 Desarrollador de Software Junior | Otavalo, Ecuador
 
 Me gusta crear soluciones digitales mediante el desarrollo de aplicaciones web y móviles. Estoy en constante aprendizaje, fortaleciendo mis habilidades en frontend, backend y bases de datos.
 
